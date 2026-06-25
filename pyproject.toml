@@ -1,0 +1,15 @@
+[project]
+name = "journeymind-ai"
+version = "0.1.0"
+dependencies = [
+    "fastapi",
+    "sqlalchemy",
+    "pydantic",
+    "pytest",
+    "uvicorn"
+]
+
+[tool.pyright]
+venvPath = "."
+venv = "venv"
+extraPaths = ["backend", "api"]
